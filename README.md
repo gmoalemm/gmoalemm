@@ -19,10 +19,13 @@ I'm currently pursuing a _**Bachelor's degree in Computer Science**_ at BGU 👨
 - 🤖 Computational Models
 - 🔌 Digital Systems
 - 🗄️ Data Base Systems
-- 🗣️ Natural Language Processing <sub>currently taking
-- ⚙️ Compiler Principles `Scheme` `OCaml` <sub>currently taking 
-- 📚 Principles of Computer Science <sub>currently taking
-- 👨‍🎓 Applied Deep Learning `Python` `PyTorch` <sub>currently taking 
+- 🗣️ Natural Language Processing
+- ⚙️ Compiler Principles `Scheme` `OCaml` `Assembly`
+- 📚 Principles of Computer Science
+- 👨‍🎓 Applied Deep Learning `Python` `PyTorch`
+- 💾 Operating Systems <sub>currently taking
+- ⌨️ Introduction to Computers <sub>currently taking
+- 👨‍🏫 Applied Machine Larning <sub>currently taking
 
 #### Math Courses ####
 - 📐 Linear Algebra for Engineering
@@ -33,5 +36,4 @@ I'm currently pursuing a _**Bachelor's degree in Computer Science**_ at BGU 👨
 - ♾️ Calculus 2
 - 🎲 Introduction to Probability
 - 📊 Probability and Statistics
-
 
