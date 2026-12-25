@@ -1,10 +1,10 @@
 ## Sapere aude! 🦉 ##
 
-[![GitHub](https://img.shields.io/badge/Personal%20Account-guychuk-brightgreen?logo=github)](https://github.com/guychuk) 
+[![GitHub](https://img.shields.io/badge/Personal%20Account-guychuk-brightgreen?logo=github)](https://github.com/guychuk)
 
 ### Hey! 🙋🏻‍♂️ ###
-My name is Guy, and this is my academic/studential GitHub account. ✏️ <br>
-I'm currently pursuing a _**Bachelor's degree in Computer Science**_ at BGU 👨🏻‍💻 <br>
+My name is Guy, and this is my academic GitHub account. ✏️ <br>
+I hold a _**B.Sc. in Computer Science**_ from Ben-Gurion University of the Negev (2022–2025). 👨🏻‍💻 <br>
 
 ### Courses I Have Taken ###
 
@@ -18,14 +18,15 @@ I'm currently pursuing a _**Bachelor's degree in Computer Science**_ at BGU 👨
 - 💬 Principles of Programming Languages (PPL) `TypeScript` `Scheme`
 - 🤖 Computational Models
 - 🔌 Digital Systems
-- 🗄️ Data Base Systems
+- 🗄️ Database Systems
 - 🗣️ Natural Language Processing
 - ⚙️ Compiler Principles `Scheme` `OCaml` `Assembly`
 - 📚 Principles of Computer Science
 - 👨‍🎓 Applied Deep Learning `Python` `PyTorch`
-- 💾 Operating Systems <sub>currently taking
-- ⌨️ Introduction to Computers <sub>currently taking
-- 👨‍🏫 Applied Machine Larning <sub>currently taking
+- 💾 Operating Systems
+- ⌨️ Introduction to Computers
+- 👨‍🏫 Applied Machine Learning
+- 🎓 Final Project
 
 #### Math Courses ####
 - 📐 Linear Algebra for Engineering
@@ -36,4 +37,3 @@ I'm currently pursuing a _**Bachelor's degree in Computer Science**_ at BGU 👨
 - ♾️ Calculus 2
 - 🎲 Introduction to Probability
 - 📊 Probability and Statistics
-
